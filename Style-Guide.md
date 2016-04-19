@@ -10,7 +10,7 @@ However, at the University of Oxford they prefer the –ise spelling as more ref
 
 Which brings us on to the next point.
 
-### Documentation is to be consistently written in Post 1776 "Franco-English" (British spelling)
+### Documentation is to be consistently written in Post 1776 "Franco-British" (Modern British spelling)
 
 we use ...ise rather than '...ize' - hence, recognise and not 'recognize'; specialise and not 'specialize'. It is also our style not to use 'x' in the middle of a word where there is an alternative spelling of 'ct' - hence, inflection - and not 'inflexion'; reflection - and not 'reflexion'; connection - and not 'connexion' etc
 
