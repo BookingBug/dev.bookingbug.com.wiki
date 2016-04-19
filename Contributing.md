@@ -4,8 +4,8 @@ If you find a bug in the source code or a mistake in the documentation, you can 
 
 Code Style
 
-- The javascript in the `/app` directory follows Airbnb's Javascript style guide.
-- The CSS follows the BEM method.
+- The javascript in the `/app` directory follows [Airbnb's Javascript style guide](https://github.com/airbnb/javascript).
+- The CSS follows the [BEM method](https://en.bem.info/method/).
 
 > There is a lot of deviations from these styles as the docs where needed quick, so feel free to re-write some code if it starts to get to you.
 
