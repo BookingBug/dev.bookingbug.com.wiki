@@ -1,1 +1,1 @@
-{"structure": { "readme": "home.md" } "plugins": [ "page-toc" ], "pluginsConfig": { } }
+{"structure": { "readme": "home.md" }, "plugins": [ "page-toc" ], "pluginsConfig": { } }
