@@ -4,7 +4,7 @@
 * ~~New UML diagrams across guides REMOVED~~
 * ~~Permissions Code Examples and rename to API authentication \(doc exsists on wiki\)~~
   * Public and Member Guide and Code examples
-* ~~In Dev: Queuing System~~
+* ~~Queuing System~~
 * SSO Code Examples
 * API Keys needs expanding with links and screenshots \(hook in live keys when logged in\)
 * Testing demo Account Guide
