@@ -40,18 +40,14 @@
 ## Javascript SDK
 
 * Overview need Expansion
-
 * SSO Code Examples
-
 * Developer Newsletter needs to be adopted by marketing dept.
-
 * Testing\/demo Account Guide
-
 * Security Info
 * Extending Directives Guide
 * Checklist
 
-  ## Integrations
+## Integrations
 
 * Single page guide for every single intergration
 
