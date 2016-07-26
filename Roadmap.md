@@ -1,8 +1,10 @@
 ## Rest API
 
 * Service Booking Examples
-* New UML diagrams across guides REMOVED
-* Permissions Code Examples and rename to API authentication \(doc exsists on wiki\)
+* ~~New UML diagrams across guides REMOVED~~
+* ~~Permissions Code Examples and rename to API authentication \(doc exsists on wiki\)~~
+  * Public and Member Guide and Code examples
+
 * Queuing Code Examples
 * SSO Code Examples
 * API Keys needs expanding with links and screenshots \(hook in live keys when logged in\)
@@ -50,5 +52,4 @@
 ## Integrations
 
 * Single page guide for every single intergration
-
 
