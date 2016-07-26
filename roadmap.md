@@ -1,27 +1,16 @@
 ## Rest API
 
 * Service Booking Examples
-
 * New UML diagrams across guides REMOVED
-
 * Permissions Code Examples and rename to API authentication \(doc exsists on wiki\)
-
 * Queuing Code Examples
-
 * SSO Code Examples
-
 * API Keys needs expanding with links and screenshots \(hook in live keys when logged in\)
-
 * _Testing\/demo Account Guide BENB_
-
 * Security Info
-
 * Checklist before production deploy
-
-
-_- Checkout Guide BENB_
-
-* Termanology
+* Checkout Guide BENB_
+* Terminology
 
 ## General
 
@@ -58,6 +47,7 @@ Developer Login EdMoss
 * Developer Newsletter needs to be adopted by marketing dept.
 
 * Testing\/demo Account Guide
+
 * Security Info
 * Extending Directives Guide
 * Checklist
