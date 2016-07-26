@@ -1,25 +1,26 @@
-**REST API****General**typed.js**Javascript SDK****Intergrations**
+**REST API\*\***General**typed.js**Javascript SDK**\*\*Intergrations**
 
 * Service Booking Examples
 
-- New UML diagrams across guides REMOVED
+* New UML diagrams across guides REMOVED
 
-- Permissions Code Examples and rename to API authentication \(doc exsists on wiki\)
+* Permissions Code Examples and rename to API authentication \(doc exsists on wiki\)
 
-- Queuing Code Examples
+* Queuing Code Examples
 
 * SSO Code Examples
+
 * API Keys needs expanding with links and screenshots \(hook in live keys when logged in\)
 * _Testing\/demo Account Guide BENB_
 
-- Security Info
+* Security Info
 
-- Checklist before production deploy
+* Checklist before production deploy
+
 
 _- Checkout Guide BENB_
 
 * Termanology
-
 
 ## General
 
@@ -47,7 +48,11 @@ Developer Login EdMoss
 * REST API Discounts A tutorial on how to work with the discounts on offer via the REST API
 * REST API Packages and Bulk Purchases A tutorial showing developers how to apply packages and bulk purchases via the API
 
+
+## Javascript SDK
+
 * Overview need Expansion
+
 * SSO Code Examples
 * Developer Newsletter needs to be adopted by marketing dept.
 * Testing\/demo Account Guide
@@ -55,5 +60,8 @@ Developer Login EdMoss
 * Extending Directives Guide
 * Checklist
 
+  ## Integrations
+
 * Single page guide for every single intergration
+
 
