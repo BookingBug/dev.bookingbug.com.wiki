@@ -6,7 +6,7 @@
   * Public and Member Guide and Code examples
 * ~~Queuing System~~
 * SSO Code Examples in Node go and swift
-* API Keys needs expanding with links and screenshots \(hook in live keys when logged in\)
+* ~~API Keys needs expanding with links \(hook in live keys when logged in\)~~
 * Testing demo Account Guide
 * Security Info
 * Checklist before production deploy
