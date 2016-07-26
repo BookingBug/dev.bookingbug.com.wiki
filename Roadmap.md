@@ -3,11 +3,8 @@
 * Service Booking Examples
 * ~~New UML diagrams across guides REMOVED~~
 * ~~Permissions Code Examples and rename to API authentication \(doc exsists on wiki\)~~
-
   * Public and Member Guide and Code examples
-
 * **In Dev: Queuing Code Examples**
-
 * SSO Code Examples
 * API Keys needs expanding with links and screenshots \(hook in live keys when logged in\)
 * Testing demo Account Guide
@@ -27,13 +24,10 @@
 * Actuall developer details in code examples when logged in obscured in ui but not on copy to clip board
 * Type review, line height and font size
 * Github Wiki
-
   * New Page Guide
   * Adding code examples
   * Versioning
-
 * ~~Roadmap needs updating to reflect this list~~
-
 * Need more digital agencies to be listed on the experts section
 * ~~Index page could have a better design highlighting the core Catgories and a call to action for each category~~
 * Copy review inline with the style guide
