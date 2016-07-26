@@ -6,7 +6,7 @@
 * Queuing Code Examples
 * SSO Code Examples
 * API Keys needs expanding with links and screenshots \(hook in live keys when logged in\)
-* _Testing\/demo Account Guide
+* Testing demo Account Guide
 * Security Info
 * Checklist before production deploy
 * Checkout Guide
