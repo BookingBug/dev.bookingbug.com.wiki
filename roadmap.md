@@ -1,4 +1,4 @@
-**REST API\*\***General**typed.js**Javascript SDK**\*\*Intergrations**
+## Rest API
 
 * Service Booking Examples
 
@@ -11,6 +11,7 @@
 * SSO Code Examples
 
 * API Keys needs expanding with links and screenshots \(hook in live keys when logged in\)
+
 * _Testing\/demo Account Guide BENB_
 
 * Security Info
@@ -48,13 +49,14 @@ Developer Login EdMoss
 * REST API Discounts A tutorial on how to work with the discounts on offer via the REST API
 * REST API Packages and Bulk Purchases A tutorial showing developers how to apply packages and bulk purchases via the API
 
-
 ## Javascript SDK
 
 * Overview need Expansion
 
 * SSO Code Examples
+
 * Developer Newsletter needs to be adopted by marketing dept.
+
 * Testing\/demo Account Guide
 * Security Info
 * Extending Directives Guide
