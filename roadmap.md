@@ -1,0 +1,59 @@
+**REST API****General**typed.js**Javascript SDK****Intergrations**
+
+* Service Booking Examples
+
+- New UML diagrams across guides REMOVED
+
+- Permissions Code Examples and rename to API authentication \(doc exsists on wiki\)
+
+- Queuing Code Examples
+
+* SSO Code Examples
+* API Keys needs expanding with links and screenshots \(hook in live keys when logged in\)
+* _Testing\/demo Account Guide BENB_
+
+- Security Info
+
+- Checklist before production deploy
+
+_- Checkout Guide BENB_
+
+* Termanology
+
+
+## General
+
+Developer Login EdMoss
+
+* Recipes \(new name\) new category
+* forum.bookingbug.com content and administration \(recurring task\)
+* Next Button on each article to take you to the next section in the catergory \(manual\)
+* Copy to clipboard button on code examples
+* Actuall developer details in code examples when logged in obscured in ui but not on copy to clip board
+* Type review, line height and font size
+* Github Wiki
+* New Page Guide
+* Adding code examples
+* Versioning
+* Roadmap needs updating to reflect this list
+* Need more digital agencies to be listed on the experts section
+* Index page could have a better design highlighting the core Catgories and a call to action for each category
+* Copy review inline with the style guide
+* Code Examples Expansion
+* API Libraries SDK's for Node, Ruby, Swift etc
+* Useful Tools A page in the documentation highlighting tools that will be of use to a developer working on the platform
+* BookingBug Widget Designer Deployed and guides written in the documentation on how to use the widget designer
+* Internationalisation Guide on translations what directives need to be added
+* REST API Discounts A tutorial on how to work with the discounts on offer via the REST API
+* REST API Packages and Bulk Purchases A tutorial showing developers how to apply packages and bulk purchases via the API
+
+* Overview need Expansion
+* SSO Code Examples
+* Developer Newsletter needs to be adopted by marketing dept.
+* Testing\/demo Account Guide
+* Security Info
+* Extending Directives Guide
+* Checklist
+
+* Single page guide for every single intergration
+
