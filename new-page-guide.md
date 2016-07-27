@@ -4,5 +4,5 @@ creating the markdown file
 
 routing and paths in the docs
 
-page structure
+page structure and code examples
 
