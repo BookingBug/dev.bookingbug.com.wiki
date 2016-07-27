@@ -2,6 +2,19 @@
 This guide will cover how to create a new page in the docs and how to structure said new page.
 
 ## creating the markdown file
+The documentation is based on a node.js express app. This has multiple routings set in `app/index.js` 
+
+```
+app.get('/', getIndexRoute);
+app.get('/docs/:category/:page?', getDocsRoute);
+app.get('/login', getLoginRoute);
+app.post('/login', postLoginRoute);
+app.get('/register', getRegisterRoute);
+```
+
+you'll note that for the `/docs` path we pass in :category and :page as request params. This allows us to have the structure of the `/docs` directory dictate the routing of the URL.
+
+
 
 ## routing and paths in the docs
 
