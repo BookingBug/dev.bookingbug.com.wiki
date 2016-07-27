@@ -1,8 +1,8 @@
 # Adding a new page to the docs
 
-creating the markdown file
+## creating the markdown file
 
-routing and paths in the docs
+## routing and paths in the docs
 
-page structure and code examples
+## page structure and code examples
 
