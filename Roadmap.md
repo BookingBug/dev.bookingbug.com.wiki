@@ -32,9 +32,7 @@
   * **In Dev: New Page Guide**
   * Adding code examples
   * Versioning
-
 * ~~Roadmap needs updating to reflect this list~~
-
 * Need more digital agencies to be listed on the experts section
 * ~~Index page could have a better design highlighting the core Catgories and a call to action for each category~~
 * Copy review inline with the style guide
