@@ -29,6 +29,7 @@ docs/rest-api
 // and the rest
 docs/rest-api/event-booking
 docs/rest-api/service-booking
+// etc etc
 ```
 
 ## routing and paths in the docs
