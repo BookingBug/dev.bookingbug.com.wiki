@@ -53,5 +53,7 @@ the menu can be editied in \`templates\/components\/menu.twig\` for the rest API
 </li>
 ```
 
+> you will note here that because we are not generating the menu items we can make one of the an external link to the API ref.
+
 ## Page structure and code examples
 
