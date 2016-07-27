@@ -45,11 +45,9 @@ the menu can be editied in \`templates\/components\/menu.twig\` for the rest API
             <li><a href="docs/rest-api/service-booking">Service Booking Guide</a></li>
             <li><a href="docs/rest-api/event-booking">Event Booking Guide</a></li>
             <li><a href="docs/rest-api/queuing">Queueing System</a></li>
-            <!-- <li><a href="docs/rest-api/checkout">Checkout</a></li> -->
             <li><a href="docs/rest-api/permissions">Permissions</a></li>
             <li><a href="docs/rest-api/sso">Single Sign On</a></li>
             <!-- <li><a href="">Packages and Bulk Purchases</a></li>
-            <li><a href="">Discounts</a></li> --> 
             <li><a href="http://apidocs.bookingbug.com/" target="_blank">API Reference</a></li>
 ```
 
