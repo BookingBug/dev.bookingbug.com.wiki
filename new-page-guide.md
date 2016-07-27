@@ -49,6 +49,7 @@ the menu can be editied in \`templates\/components\/menu.twig\` for the rest API
             <li><a href="docs/rest-api/sso">Single Sign On</a></li>
             <!-- <li><a href="">Packages and Bulk Purchases</a></li>
             <li><a href="http://apidocs.bookingbug.com/" target="_blank">API Reference</a></li>
+        </ul>
 </li>
 ```
 
