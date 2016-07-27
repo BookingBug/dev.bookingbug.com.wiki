@@ -34,7 +34,11 @@ docs/rest-api/service-booking
 
 This also has the benifit of being able to organise the menu as you like.
 
-the menu can be editied in \`templates\/components\/menu.twig
+the menu can be editied in \`templates\/components\/menu.twig\` for the rest API we can create the static template like so.
+
+```
+
+```
 
 ## page structure and code examples
 
