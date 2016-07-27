@@ -36,9 +36,11 @@ This also has the benifit of being able to organise the menu as you like.
 
 the menu can be editied in \`templates\/components\/menu.twig\` for the rest API we can create the static template like so.
 
-```
+\`\`\`
 
-```
+&lt;li&gt;&lt;span&gt;&lt;i class="fa fa-fw fa-terminal"&gt;&nbsp;&lt;\/i&gt;REST API&lt;\/span&gt; &lt;ul&gt; &lt;li&gt;&lt;a href="docs\/rest-api"&gt;Overview&lt;\/a&gt;&lt;\/li&gt; &lt;li&gt;&lt;a href="docs\/rest-api\/authentication"&gt;Authentication&lt;\/a&gt;&lt;\/li&gt; &lt;li&gt;&lt;a href="docs\/rest-api\/service-booking"&gt;Service Booking Guide&lt;\/a&gt;&lt;\/li&gt; &lt;li&gt;&lt;a href="docs\/rest-api\/event-booking"&gt;Event Booking Guide&lt;\/a&gt;&lt;\/li&gt; &lt;li&gt;&lt;a href="docs\/rest-api\/queuing"&gt;Queueing System&lt;\/a&gt;&lt;\/li&gt; &lt;!-- &lt;li&gt;&lt;a href="docs\/rest-api\/checkout"&gt;Checkout&lt;\/a&gt;&lt;\/li&gt; --&gt; &lt;li&gt;&lt;a href="docs\/rest-api\/permissions"&gt;Permissions&lt;\/a&gt;&lt;\/li&gt; &lt;li&gt;&lt;a href="docs\/rest-api\/sso"&gt;Single Sign On&lt;\/a&gt;&lt;\/li&gt; &lt;!-- &lt;li&gt;&lt;a href=""&gt;Packages and Bulk Purchases&lt;\/a&gt;&lt;\/li&gt; &lt;li&gt;&lt;a href=""&gt;Discounts&lt;\/a&gt;&lt;\/li&gt; --&gt; &lt;li&gt;&lt;a href="http:\/\/apidocs.bookingbug.com\/" target="\_blank"&gt;API Reference&lt;\/a&gt;&lt;\/li&gt;
+
+\`\`\`
 
 ## page structure and code examples
 
