@@ -36,5 +36,22 @@ This also has the benifit of being able to organise the menu as you like.
 
 the menu can be editied in \`templates\/components\/menu.twig\` for the rest API we can create the static template like so.
 
+```
+<li>
+    <span><i class="fa fa-fw fa-terminal">&nbsp;</i>REST API</span> 
+        <ul> 
+            <li><a href="docs/rest-api">Overview</a></li>
+            <li><a href="docs/rest-api/authentication">Authentication</a></li>
+            <li><a href="docs/rest-api/service-booking">Service Booking Guide</a></li>
+            <li><a href="docs/rest-api/event-booking">Event Booking Guide</a></li>
+            <li><a href="docs/rest-api/queuing">Queueing System</a></li>
+            <!-- <li><a href="docs/rest-api/checkout">Checkout</a></li> -->
+            <li><a href="docs/rest-api/permissions">Permissions</a></li>
+            <li><a href="docs/rest-api/sso">Single Sign On</a></li>
+            <!-- <li><a href="">Packages and Bulk Purchases</a></li>
+            <li><a href="">Discounts</a></li> --> 
+            <li><a href="http://apidocs.bookingbug.com/" target="_blank">API Reference</a></li>
+```
+
 ## page structure and code examples
 
