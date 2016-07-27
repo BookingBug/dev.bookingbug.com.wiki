@@ -32,7 +32,5 @@ docs/rest-api/service-booking
 // etc etc
 ```
 
-## routing and paths in the docs
-
 ## page structure and code examples
 
