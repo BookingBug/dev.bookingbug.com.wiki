@@ -14,7 +14,7 @@ app.post('/login', postLoginRoute);
 app.get('/register', getRegisterRoute);
 ```
 
-You'll note that for the `/docs` path we pass in \`:category\` and `:page\` as request params. This allows us to have the structure of the `/docs` directory dictate the routing of the URL.
+You'll note that for the `/docs` path we pass in `:category\` and `:page\` as request params. This allows us to have the structure of the `/docs` directory dictate the routing of the URL.
 
 If you take a look at the rest-api directory you'll note the file names match the URL.
 
