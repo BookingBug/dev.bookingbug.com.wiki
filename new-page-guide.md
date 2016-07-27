@@ -18,8 +18,6 @@ You'll note that for the `/docs` path we pass in `:category` and `:page` as requ
 
 If you take a look at the rest-api directory you'll note the file names match the URL.
 
-![](/assets/Screen Shot 2016-07-27 at 14.46.00.png)
-
 So you have the following URL's
 
 ```
