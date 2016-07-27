@@ -16,6 +16,7 @@
 ## General
 
 * Developer Portal
+* Swagger Docs needs wayyy more details on params added
 * Next article button
 * Recipes \(new name\) new category
 * forum.bookingbug.com content and administration \(recurring task\)
