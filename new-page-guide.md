@@ -53,5 +53,5 @@ the menu can be editied in \`templates\/components\/menu.twig\` for the rest API
 </li>
 ```
 
-## page structure and code examples
+## Page structure and code examples
 
