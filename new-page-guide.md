@@ -1,8 +1,10 @@
 # Adding a new page to the docs
+
 This guide will cover how to create a new page in the docs and how to structure said new page.
 
 ## Creating the markdown file
-The documentation is based on a node.js express app. This has multiple routings set in `app/index.js` 
+
+The documentation is based on a node.js express app. This has multiple routings set in `app/index.js`
 
 ```
 app.get('/', getIndexRoute);
@@ -16,7 +18,18 @@ You'll note that for the `/docs` path we pass in :category and :page as request 
 
 If you take a look at the rest-api directory you'll note the file names match the URL.
 
+![](/assets/Screen Shot 2016-07-27 at 14.46.00.png)
 
+So you have the following URL's
+
+```
+// loads the index markdown file
+docs/rest-api
+
+// and the rest
+docs/rest-api/event-booking
+docs/rest-api/service-booking
+```
 
 ## routing and paths in the docs
 
