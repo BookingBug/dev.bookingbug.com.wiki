@@ -12,7 +12,7 @@ app.post('/login', postLoginRoute);
 app.get('/register', getRegisterRoute);
 ```
 
-you'll note that for the `/docs` path we pass in :category and :page as request params. This allows us to have the structure of the `/docs` directory dictate the routing of the URL.
+You'll note that for the `/docs` path we pass in :category and :page as request params. This allows us to have the structure of the `/docs` directory dictate the routing of the URL.
 
 
 
