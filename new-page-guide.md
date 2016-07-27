@@ -32,5 +32,7 @@ docs/rest-api/service-booking
 // etc etc
 ```
 
+This also has the benifit of being able to organise the menu as you like.
+
 ## page structure and code examples
 
