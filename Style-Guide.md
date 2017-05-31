@@ -32,7 +32,7 @@ This is obviously due to the fact that the Franco-English spelling of the word w
 
 We also use a few more defined spellings across the documentation such as **queuing** rather than **queueing**
 
-> Would you like to argue about this and possibly descend into a knife fight? email max@lemondigits.com
+> Would you like to argue about this and possibly descend into a knife fight? email  hello@maxmckenzie.uk
 
 ## Arrangement
 Each section of the documentation should be named as per the service it describes. for example the `JavaScript SDK` within each of these sections. The following sub sections should be defined in this order. Not all are necessary and you can drop ones that are not appropriate.
@@ -42,7 +42,7 @@ Each section of the documentation should be named as per the service it describe
 - **Getting Started** Once installed this section defines what can be done next.
 - **Components and Snippets** Useful snippets of code and examples of how to expand said code can be defined in here. It does not need to be 100% comprehensive of the service. It serves as a way to get the reader to become familiar with the syntax.
 - **Demo's** If possible working demo's examples of implementations should be freely available on Github. This will help people to understand the implementation and in some cases use the examples in there own code base.
-- **API Reference and Tools** Complete Self Generating References should be included here. As well as any usfull tools such as debug tools CLI tools and JSFiddle like tools.
+- **API Reference and Tools** Complete Self Generating References should be included here. As well as any useful tools such as debug tools CLI tools and JSFiddle like tools.
 - **Use Cases** This was going to be its own section. However it's more appropriate within the section that the use case describes. Therefore it should be included as a sub section.
 
 
